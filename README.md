@@ -35,13 +35,13 @@ A change risk engine that gives change managers a consistent, explainable score 
 
 | Item | Details |
 |---|---|
-| Project | 07: Change Risk Assessment Engine |
+| Project | Change Risk Assessment Engine |
 | Category | ITSM |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
-| Repository | `servicenow-project-07-change-risk-assessment` |
+| Author | BOMMANA LOKESH KUMAR |
+| ServiceNow release | BRAZIL |
+| Repository | `servicenow-project-change-risk-assessment` |
 
 ## Business problem
 
